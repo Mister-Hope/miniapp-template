@@ -32,8 +32,8 @@
     "@mptool/all": "0.20.1"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "@mr-hope/tsconfig": "0.0.4",
     "del": "9.0.1",
     "gulp": "5.0.1",
