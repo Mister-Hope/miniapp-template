@@ -44,7 +44,7 @@
     "gulp5-sass-plugin": "2.2.0",
     "husky": "9.1.7",
     "innenu-generator": "0.25.0",
-    "miniprogram-api-typings": "5.3.1",
+    "miniprogram-api-typings": "5.3.2",
     "nano-staged": "1.0.2",
     "oxc-config-hope": "0.3.15",
     "oxfmt": "0.82.0",
