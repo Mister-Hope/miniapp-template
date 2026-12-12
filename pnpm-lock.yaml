@@ -276,8 +276,8 @@ importers:
         specifier: 2.0.0
         version: 2.0.0(@cloudbase/adapter-interface@0.7.1)(@cloudbase/utilities@3.0.4)(jsonwebtoken@9.0.3)(web-streams-polyfill@4.5.1)(ws@8.23.0)
       '@cloudbase/js-sdk':
-        specifier: 3.11.2
-        version: 3.11.2
+        specifier: 3.11.3
+        version: 3.11.3
 
   cloud/login:
     dependencies:
@@ -285,8 +285,8 @@ importers:
         specifier: 2.0.0
         version: 2.0.0(@cloudbase/adapter-interface@0.7.1)(@cloudbase/utilities@3.0.4)(jsonwebtoken@9.0.3)(web-streams-polyfill@4.5.1)(ws@8.23.0)
       '@cloudbase/js-sdk':
-        specifier: 3.11.2
-        version: 3.11.2
+        specifier: 3.11.3
+        version: 3.11.3
 
 packages:
 
@@ -316,11 +316,11 @@ packages:
       web-streams-polyfill: ^4.1.0
       ws: ^8.18.0
 
-  '@cloudbase/adapter-wx_mp@1.5.0':
-    resolution: {integrity: sha512-lV14OZgpW9uQ+cYomtIllqJn1M54UYVvzfUgA07mJ07qCrv7UlBPwDCiJO5U/sBr0I58VZTqeAXgogQua1bleg==}
+  '@cloudbase/adapter-wx_mp@1.5.1':
+    resolution: {integrity: sha512-Fid5AahNLEKpKxMHLptrBuPkPIcSf9ZpVbhi6u+YwUBGVd2a6O5yg/4mUAqwbMCdvUQj6WvExoRQt/PutUybjA==}
 
-  '@cloudbase/js-sdk@3.11.2':
-    resolution: {integrity: sha512-UQCambR3ZsX1Ys/RibxXi380sA6KoZEjhkGgc73ySSkHae5UmEKbJBa0kXrwd80qnt5rKxmIsvoeqXCvytVhzw==}
+  '@cloudbase/js-sdk@3.11.3':
+    resolution: {integrity: sha512-2bAdZOz4ysEcJ6Cuo0G7W5vz+oTHypfkQtQcJke3lAx/YC23h1L53xEz9ayn3z0C9qS7QXXYpPsnePOwgxeu7g==}
 
   '@cloudbase/signature-nodejs@2.2.2':
     resolution: {integrity: sha512-hPqxAaqRh5MVXNv2GjkzhWc2WU/XqMUgvDjjl6y2LT7W21WlmhGJodSbu99vH9xAhY/918veQr+gqhj1xCrGtg==}
@@ -1473,6 +1473,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -2948,15 +2949,15 @@ snapshots:
       web-streams-polyfill: 4.5.1
       ws: 8.23.0
 
-  '@cloudbase/adapter-wx_mp@1.5.0':
+  '@cloudbase/adapter-wx_mp@1.5.1':
     dependencies:
       '@cloudbase/adapter-interface': 0.8.0
       web-streams-polyfill: 4.5.1
 
-  '@cloudbase/js-sdk@3.11.2':
+  '@cloudbase/js-sdk@3.11.3':
     dependencies:
       '@cloudbase/adapter-interface': 0.8.0
-      '@cloudbase/adapter-wx_mp': 1.5.0
+      '@cloudbase/adapter-wx_mp': 1.5.1
       '@cloudbase/wx-cloud-client-sdk': 1.8.11
       '@mattiasbuelens/web-streams-adapter': 0.1.0
       bson: 6.10.4
@@ -2994,7 +2995,7 @@ snapshots:
 
   '@cloudbase/wx-cloud-client-sdk@1.8.11':
     dependencies:
-      '@cloudbase/adapter-wx_mp': 1.5.0
+      '@cloudbase/adapter-wx_mp': 1.5.1
       core-js-pure: 3.51.0
 
   '@commitlint/cli@21.3.0(conventional-commits-parser@7.1.4)(typescript@6.0.3)':
