@@ -6,7 +6,7 @@ import { tip } from "./wx.js";
 /**
  * 根据用户设置，判断当前小程序是否应启用夜间模式
  *
- * @param sysInfo 设备与运行环境信息，默认为当前设备与运行环境信息
+ * @param sysInfo - 设备与运行环境信息，默认为当前设备与运行环境信息
  * @returns 夜间模式状态
  */
 export const getDarkmode = (
@@ -25,7 +25,7 @@ interface LoginCloudFunctionResult {
 /**
  * 登录
  *
- * @param globalData 全局数据
+ * @param globalData - 全局数据
  */
 export const login = (globalData: GlobalData): void => {
   const openid = wx.getStorageSync<string | undefined>("openid");
@@ -107,7 +107,7 @@ export const registAction = (): void => {
  *
  * 负责检查通知与小程序更新，注册网络、内存、截屏的监听
  *
- * @param globalData 小程序的全局数据
+ * @param globalData - 小程序的全局数据
  */
 export const startup = (globalData: GlobalData): void => {
   // 获取设备与运行环境信息

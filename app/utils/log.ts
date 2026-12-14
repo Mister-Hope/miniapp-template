@@ -4,26 +4,42 @@
 const log = wx.getRealtimeLogManager ? wx.getRealtimeLogManager() : wx.getLogManager({ level: 1 });
 const hasRealtime = "getRealtimeLogManager" in wx;
 
-/** 写入普通日志 */
+/**
+ * 写入普通日志
+ *
+ * @param args - 日志内容
+ */
 export const debug = (...args: any[]): void => {
   console.log(...args);
   if (hasRealtime) log.info("debug", ...args);
   else (log as WechatMiniprogram.LogManager).debug(...args);
 };
 
-/** 写入信息日志 */
+/**
+ * 写入信息日志
+ *
+ * @param args - 日志内容
+ */
 export const info = (...args: any[]): void => {
   console.info(...args);
   log.info(...args);
 };
 
-/** 写入警告日志 */
+/**
+ * 写入警告日志
+ *
+ * @param args - 日志内容
+ */
 export const warn = (...args: any[]): void => {
   console.warn(...args);
   log.warn(...args);
 };
 
-/** 写入错误日志 */
+/**
+ * 写入错误日志
+ *
+ * @param args - 日志内容
+ */
 export const error = (...args: any[]): void => {
   console.error(...args);
   if (hasRealtime) (log as WechatMiniprogram.RealtimeLogManager).error(...args);
@@ -33,7 +49,7 @@ export const error = (...args: any[]): void => {
 /**
  * 写入过滤信息
  *
- * @param filterMsg 过滤信息
+ * @param filterMsg - 过滤信息
  */
 export const fliter = (filterMsg: string): void => {
   if (hasRealtime) (log as WechatMiniprogram.RealtimeLogManager).setFilterMsg(filterMsg);

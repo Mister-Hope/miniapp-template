@@ -3,9 +3,9 @@ import { error, info, warn } from "./log.js";
 /**
  * 显示提示文字
  *
- * @param text 提示文字
- * @param duration 提示持续时间，单位 ms，默认为 `1500`
- * @param icon 提示图标，默认为 `'none'`
+ * @param text - 提示文字
+ * @param duration - 提示持续时间，单位 ms，默认为 `1500`
+ * @param icon - 提示图标，默认为 `'none'`
  */
 export const tip = (
   text: string,
@@ -18,10 +18,10 @@ export const tip = (
 /**
  * 显示提示窗口
  *
- * @param title 提示文字
- * @param content 提示文字
- * @param confirmFunc 点击确定的回调函数
- * @param cancelFunc 点击取消的回调函数，不填则不显示取消按钮
+ * @param title - 提示文字
+ * @param content - 提示文字
+ * @param confirmFunc - 点击确定的回调函数
+ * @param cancelFunc - 点击取消的回调函数，不填则不显示取消按钮
  */
 export const modal = (
   title: string,
@@ -46,9 +46,9 @@ export const modal = (
 /**
  * 确认操作
  *
- * @param actionText 行为文字
- * @param confirmFunc 确定回调函数
- * @param cancelFunc 取消回调函数
+ * @param actionText - 行为文字
+ * @param confirmFunc - 确定回调函数
+ * @param cancelFunc - 取消回调函数
  */
 export const confirm = (
   actionText: string,
@@ -105,8 +105,8 @@ export const netReport = (): void => {
 /**
  * 上传文件到云开发存储
  *
- * @param filePath 本地缓存文件目录
- * @param cloudPath 云文件目录
+ * @param filePath - 本地缓存文件目录
+ * @param cloudPath - 云文件目录
  * @returns 返回一个 Promise 对象，成功时返回云文件 ID，失败时返回错误信息
  */
 export const uploadCloudFile = (filePath: string, cloudPath: string): Promise<string> =>
