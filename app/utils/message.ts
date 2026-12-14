@@ -26,9 +26,9 @@ class Message {
   /**
    * 订阅事件
    *
-   * @param eventId 订阅事件名称
-   * @param handler 处理函数
-   * @param once 是否只处理一次
+   * @param eventId - 订阅事件名称
+   * @param handler - 处理函数
+   * @param once - 是否只处理一次
    * @returns 取消监听函数
    */
   // oxlint-disable-next-line typescript/no-unnecessary-type-parameters
@@ -48,10 +48,10 @@ class Message {
   /**
    * 取消订阅事件
    *
-   * @param eventId 需要取消的订阅事件名称
+   * @param eventId - 需要取消的订阅事件名称
    *
    *   - 设置为`all`即取消所有
-   * @param handler 需要取消的监听处理函数，不填则取消所有监听处理函数
+   * @param handler - 需要取消的监听处理函数，不填则取消所有监听处理函数
    */
   // oxlint-disable-next-line typescript/no-unnecessary-type-parameters
   off<T extends any[]>(eventId: string | string[], handler: (...args: T) => void): void {
@@ -79,8 +79,8 @@ class Message {
   /**
    * 触发订阅事件
    *
-   * @param eventId 订阅事件名称
-   * @param args 参数
+   * @param eventId - 订阅事件名称
+   * @param args - 参数
    */
   emit(eventId: string, ...args: any[]): void {
     /** 事件处理器 */
