@@ -276,8 +276,8 @@ importers:
         specifier: 2.0.0
         version: 2.0.0(@cloudbase/adapter-interface@0.7.1)(@cloudbase/utilities@3.0.4)(jsonwebtoken@9.0.3)(web-streams-polyfill@4.5.1)(ws@8.23.2)
       '@cloudbase/js-sdk':
-        specifier: 3.11.3
-        version: 3.11.3
+        specifier: 3.11.4
+        version: 3.11.4
 
   cloud/login:
     dependencies:
@@ -285,8 +285,8 @@ importers:
         specifier: 2.0.0
         version: 2.0.0(@cloudbase/adapter-interface@0.7.1)(@cloudbase/utilities@3.0.4)(jsonwebtoken@9.0.3)(web-streams-polyfill@4.5.1)(ws@8.23.2)
       '@cloudbase/js-sdk':
-        specifier: 3.11.3
-        version: 3.11.3
+        specifier: 3.11.4
+        version: 3.11.4
 
 packages:
 
@@ -319,8 +319,8 @@ packages:
   '@cloudbase/adapter-wx_mp@1.5.1':
     resolution: {integrity: sha512-Fid5AahNLEKpKxMHLptrBuPkPIcSf9ZpVbhi6u+YwUBGVd2a6O5yg/4mUAqwbMCdvUQj6WvExoRQt/PutUybjA==}
 
-  '@cloudbase/js-sdk@3.11.3':
-    resolution: {integrity: sha512-2bAdZOz4ysEcJ6Cuo0G7W5vz+oTHypfkQtQcJke3lAx/YC23h1L53xEz9ayn3z0C9qS7QXXYpPsnePOwgxeu7g==}
+  '@cloudbase/js-sdk@3.11.4':
+    resolution: {integrity: sha512-cWlCZUUXsx4K7T3AyQ18BHAs3XTJXehc6eWLJabG4lZFnGd5UK5AztPRfCrtU5qOy1DMLBu17eBXp1gYLxXjqw==}
 
   '@cloudbase/signature-nodejs@2.2.2':
     resolution: {integrity: sha512-hPqxAaqRh5MVXNv2GjkzhWc2WU/XqMUgvDjjl6y2LT7W21WlmhGJodSbu99vH9xAhY/918veQr+gqhj1xCrGtg==}
@@ -2809,7 +2809,7 @@ snapshots:
       '@cloudbase/adapter-interface': 0.8.0
       web-streams-polyfill: 4.5.1
 
-  '@cloudbase/js-sdk@3.11.3':
+  '@cloudbase/js-sdk@3.11.4':
     dependencies:
       '@cloudbase/adapter-interface': 0.8.0
       '@cloudbase/adapter-wx_mp': 1.5.1
