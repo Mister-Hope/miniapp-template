@@ -12,7 +12,6 @@ allowBuilds:
 overrides:
   css: npm:@adobe/css-tools@^5.0.0
   postcss: ^8.5.33
-  sax: ^1.8.1
   vinyl-fs: ^4.0.2
 
 virtualStoreType: global
