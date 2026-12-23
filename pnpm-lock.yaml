@@ -184,6 +184,7 @@ settings:
 overrides:
   css: npm:@adobe/css-tools@^5.0.0
   postcss: ^8.5.33
+  sax: ^1.8.1
   vinyl-fs: ^4.0.2
 
 importers:
@@ -2304,9 +2305,9 @@ packages:
     engines: {node: '>=20.19.0'}
     hasBin: true
 
-  sax@2.0.0:
-    resolution: {integrity: sha512-/uNnF3CshqWeVUk22AKAqN8GSYZL0zUX8dO1IB3GaR+cBHQjCMf41GoQWXX0HIKvUK4AxLhcsY6EYxOVxSzIfg==}
-    engines: {node: '>=22'}
+  sax@1.8.1:
+    resolution: {integrity: sha512-eeTfYeNqx5qwVmnVcjreqzKR0tI7o/eTIKSEUjD3Wwje1jnjM0tJSvt4uCgn3HuXbBe7gC58sGhMklF6uCSOpQ==}
+    engines: {node: '>=11.0.0'}
 
   sdk-base@2.0.1:
     resolution: {integrity: sha512-eeG26wRwhtwYuKGCDM3LixCaxY27Pa/5lK4rLKhQa7HBjJ3U3Y+f81MMZQRsDw/8SC2Dao/83yJTXJ8aULuN8Q==}
@@ -4607,7 +4608,7 @@ snapshots:
     optionalDependencies:
       '@parcel/watcher': 2.6.0
 
-  sax@2.0.0: {}
+  sax@1.8.1: {}
 
   sdk-base@2.0.1:
     dependencies:
@@ -5087,7 +5088,7 @@ snapshots:
 
   xml2js@0.6.2:
     dependencies:
-      sax: 2.0.0
+      sax: 1.8.1
       xmlbuilder: 11.0.1
 
   xmlbuilder@11.0.1: {}
