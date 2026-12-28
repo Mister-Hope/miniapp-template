@@ -7,6 +7,11 @@
     {
       "automerge": true,
       "matchDepTypes": ["devDependencies"]
+    },
+    {
+      "description": "gulp-typescript 6.0.0-alpha.1 depends on typescript.convertCompilerOptionsFromJson, which TypeScript 7 removed; keep 6.0.3 until the gulp build is migrated.",
+      "enabled": false,
+      "matchPackageNames": ["typescript"]
     }
   ],
   "lockFileMaintenance": {
