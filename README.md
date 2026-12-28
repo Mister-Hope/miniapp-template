@@ -12,6 +12,10 @@
 
 - 使用 `pnpm lint` 格式化小程序代码
 
+## 依赖升级
+
+依赖升级通过 `ncu` 和 Renovate 检查：`ncu` 配置在 `.ncurc.js`，Renovate 配置在 `.github/renovate.json`。TypeScript 固定在 6.0.3：当前 gulp 构建使用的 `gulp-typescript@6.0.0-alpha.1` 依赖 `typescript.convertCompilerOptionsFromJson`，该 API 在 TypeScript 7 中已被移除，升级到 TypeScript 7 会直接导致构建失败。因此 `.ncurc.js` 的 `filter` 排除了 `typescript`，Renovate 的 `packageRules` 对 `typescript` 设置了 `enabled: false`；在 gulp 构建流程迁移完成前，请保持 TypeScript 6.0.3，不要自动升级 TypeScript。
+
 ## 提交
 
 模板使用 `husky` 配合 `nano-staged` 保证代码在提交时通过校验。你需要使用 `pnpm commit` 命令进行提交。
