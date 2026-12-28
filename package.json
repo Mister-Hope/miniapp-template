@@ -54,7 +54,7 @@
     "prettier": "3.10.3",
     "stylelint": "18.3.0",
     "stylelint-config-hope": "13.0.1",
-    "tsdown": "0.23.12",
+    "tsdown": "0.23.13",
     "typescript": "6.0.3",
     "unrun": "0.3.1"
   },
@@ -89,7 +89,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.30.1",
+      "version": "12.31.0",
       "onFail": "download"
     },
     "runtime": {
